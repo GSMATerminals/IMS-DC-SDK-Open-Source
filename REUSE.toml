@@ -14,7 +14,12 @@ SPDX-License-Identifier = "CC-BY-4.0"
 SPDX-FileCopyrightText = "Copyright 2025-China Telecom Research Institute. All Rights Reserved."
 
 [[annotations]]
-path = ["miniappdevelop/jssdk/src/bridge.js"]
+path = [
+    "miniappdevelop/jssdk/src/bridge.js",
+    "core/src/main/java/com/ct/ertclib/dc/core/miniapp/ui/webview/DWebView.java",
+    "core/src/main/java/com/ct/ertclib/dc/core/miniapp/ui/webview/CompletionHandler.java",
+    "core/src/main/java/com/ct/ertclib/dc/core/miniapp/ui/webview/OnReturnValue.java",
+]
 SPDX-License-Identifier = "MIT"
 SPDX-FileCopyrightText = "Copyright (c) wendux"
 
