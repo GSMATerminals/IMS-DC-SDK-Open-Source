@@ -2,7 +2,7 @@
 > **本仓库已归档并迁移至新仓库：[opendckit/ims-dc-sdk](https://github.com/opendckit/ims-dc-sdk)**
 >
 > - **仓库状态：** 当前仓库已转为只读归档状态，不再进行代码更新、版本发布，也不再受理新的Issue或Pull Request。
-> - **新仓库地址：** 后续所有开发维护、版本发布、问题反馈与贡献均已迁移至**[https://github.com/opendckit/ims-dc-sdk](https://github.com/opendckit/ims-dc-sdk)**。
+> - **新仓库地址：** 后续所有开发维护、版本发布、问题反馈与贡献均已迁移至 **[https://github.com/opendckit/ims-dc-sdk](https://github.com/opendckit/ims-dc-sdk)**。
 > - 近期我们清理了仓库中的历史大文件并重写了Git提交历史。
 >   如果您是原有的贡献者，在执行`git pull`时遇到报错或大量冲突，**请勿强行合并(force merge)**。
 >   请备份您本地的更改，并**重新Clone仓库**。给您带来的不便，敬请谅解。
