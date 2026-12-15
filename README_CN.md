@@ -1,5 +1,6 @@
 > [!WARNING]
-> **本仓库已归档并迁移至新仓库：[opendckit/ims-dc-sdk](https://github.com/opendckit/ims-dc-sdk)**
+>
+> - **本仓库已归档并迁移至新仓库：[opendckit/ims-dc-sdk](https://github.com/opendckit/ims-dc-sdk)**
 >
 > - **仓库状态：** 当前仓库已转为只读归档状态，不再进行代码更新、版本发布，也不再受理新的Issue或Pull Request。
 > - **新仓库地址：** 后续所有开发维护、版本发布、问题反馈与贡献均已迁移至 **[https://github.com/opendckit/ims-dc-sdk](https://github.com/opendckit/ims-dc-sdk)**。
